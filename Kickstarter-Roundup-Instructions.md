@@ -21,7 +21,7 @@ Note: these instructions assume you're using RStudio. If you already have experi
 4. **Run the command to generate the post.** Do this by typing one of the following in the Console in the lower left section of RStudio:
     - If running the script the same day you are posting, type: `output <- createKsPost()`
     - If, like I often do, you are running the script the night before, you need to tell the function to pretend that it's tomorrow so it will grab the correct date range of projects. type: `output <- createKsPost(today() + 1)`. (There may be other ways of passing the idea of 'tomorrow' to the script, but this is simple and works consistently. Just know that the function expects an object of type Date.)
-    - Note: `output` is just a variable name, you can call it anything you want. Usually, you won't have to 
+    - Note: `output` is just a variable name, you can call it anything you want. Usually, you won't have to do anything with this, but this object saves the raw tables created before they are written out to the file. These are there in case something in the file gets deleted by accident, you can look at the tables and see what data was included before you edited anything.
 5. **Verify the files were created.** In the directory you figured out in step 3, you should see two files: `kspost.txt` and `kspostlog.txt`. (You can ignore any warnings that appear in the Console. I'm working on eliminating those, but they don't affect anything.) Open up the `kspost.txt` file and double check that there are two lists in there, one for "Ending Soon" and one for "New This Week".
 
 ### What To Do If Something Goes Wrong
